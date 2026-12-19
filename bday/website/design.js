@@ -10,7 +10,7 @@ window.birthdayDesign = {
   pinFormat: "MMDDYY",
 
   // Adjust both the lettering and the girl together. Width is capped on phones.
-  heading: { size: 122, x: 0, y: 0, angle: 0, show: true },
+  heading: { size: 135, x: 0, y: -1, angle: 0, show: true },
 
   // Fine-tune each cutout. Empty image strings keep the original pictures.
   // To replace a cutout, put a new file in art and use e.g. image: "art/girl.png".
